@@ -1,12 +1,12 @@
 %define  oname  django-authority
 Name:           python-%{oname}
 Version:        0.4
-Release:        2
+Release:        3
 Summary:        A Django app for generic per-object permissions and custom permission checks
 
 Group:          Development/Python
 License:        BSD
-URL:            https://bitbucket.org/jezdez/%{oname}/
+URL:            https://github.com/jazzband/django-authority/
 Source:         http://bitbucket.org/jezdez/%{oname}/downloads/%{oname}-%{version}.tar.gz
 BuildRoot:      %{_tmppath}/%{name}-%{version}-%{release}-root
 
